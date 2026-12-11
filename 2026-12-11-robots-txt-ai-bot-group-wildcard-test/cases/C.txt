@@ -1,0 +1,8 @@
+User-agent: GPTBot
+Disallow: /drafts/
+
+User-agent: *
+Disallow: /private/
+
+User-agent: GPTBot
+Disallow: /members/

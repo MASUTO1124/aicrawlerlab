@@ -1,0 +1,68 @@
+{
+  "dataset": "synthetic",
+  "seed": 20261203,
+  "n": 10000,
+  "python": "3.12.16",
+  "parameter_probabilities": {
+    "consent": 0.9,
+    "stock_drop": 0.08,
+    "price_change": 0.12,
+    "delivery_late": 0.05,
+    "expired": 0.03,
+    "step_up": 0.05,
+    "retry": 0.1
+  },
+  "fixture_tests_passed": 9,
+  "baseline": {
+    "eligible": 6398,
+    "attempts": 10983,
+    "orders": 10983,
+    "duplicate_orders": 983,
+    "unsafe_order": 3602,
+    "eligible_success": 6398,
+    "stopped": 0,
+    "incident_scenarios": 4230,
+    "incident_pct": 42.3,
+    "duplicate_scenarios": 983,
+    "eligible_success_pct": 100.0
+  },
+  "guarded": {
+    "eligible": 6398,
+    "attempts": 7026,
+    "orders": 6398,
+    "duplicate_orders": 0,
+    "unsafe_order": 0,
+    "eligible_success": 6398,
+    "stopped": 3602,
+    "incident_scenarios": 0,
+    "incident_pct": 0.0,
+    "duplicate_scenarios": 0,
+    "eligible_success_pct": 100.0
+  },
+  "sales_examples": [
+    {
+      "case": "low",
+      "visits_added": 100,
+      "conversion_rate_assumption": 0.02,
+      "aov_jpy_assumption": 5000,
+      "expected_orders": 2.0,
+      "order_sales_jpy": 10000
+    },
+    {
+      "case": "middle",
+      "visits_added": 300,
+      "conversion_rate_assumption": 0.03,
+      "aov_jpy_assumption": 5000,
+      "expected_orders": 9.0,
+      "order_sales_jpy": 45000
+    },
+    {
+      "case": "high",
+      "visits_added": 800,
+      "conversion_rate_assumption": 0.04,
+      "aov_jpy_assumption": 5000,
+      "expected_orders": 32.0,
+      "order_sales_jpy": 160000
+    }
+  ]
+}

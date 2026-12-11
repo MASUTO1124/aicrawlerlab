@@ -19,3 +19,7 @@ AiCrawlerLab.（株式会社Trillion Bank）が trillion-bank.jp で公開した
 ## 誤りを見つけたら
 
 記事のお問い合わせ窓口からお知らせください。
+
+## ライセンス
+
+コードと結果は [MIT ライセンス](LICENSE) で公開しています。記事の本文は trillion-bank.jp のものです。

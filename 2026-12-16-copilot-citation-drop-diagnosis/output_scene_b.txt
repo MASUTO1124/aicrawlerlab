@@ -1,0 +1,11 @@
+合計 前:244 今:161 差:-83
+引用されたページ数 前:12 今:12
+減った分の8割を占めるページ: 7 / 12
+ /guide/ai-search/ -13 (前 40 → 今 27)
+ /guide/robots/ -12 (前 35 → 今 23)
+ /guide/bot-verify/ -10 (前 30 → 今 20)
+ /faq/pricing-policy/ -9 (前 28 → 今 19)
+ /blog/geo-test/ -9 (前 26 → 今 17)
+ /blog/feed-check/ -8 (前 24 → 今 16)
+ /blog/citation-check/ -8 (前 22 → 今 14)
+判定: 全体に広い → robots.txt・WAF・サイト全体の設定と、質問の需要の変化を先に確かめる

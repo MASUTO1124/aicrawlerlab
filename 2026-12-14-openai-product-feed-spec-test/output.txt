@@ -1,0 +1,33 @@
+EG-001|問題なし|
+EG-002|問題なし|
+EG-003|問題なし|
+EG-004|問題なし|
+EG-005|問題なし|
+EG-006|問題なし|
+EG-007|問題なし|
+EG-008|問題なし|
+EG-009|問題なし|
+EG-010|問題なし|
+EG-011|問題なし|
+EG-012|問題なし|
+EG-013|行が外れる|availability=None
+EG-013|必須の欄が欠ける|availability
+EG-014|行が外れる|availability='limited'
+EG-015|行が外れる|availability='In Stock'
+EG-016|注意|availability=unknown
+EG-017|値が使われない|sale_price='30.00 USD'
+EG-018|値が使われない|sale_price='24.00 USD'
+EG-019|値が使われない|sale_price='18.00 CAD'
+EG-020|問題なし|
+EG-021|価格の形が違う|price='1,200.00 USD'
+EG-022|価格の形が違う|price='24 usd'
+EG-023|値が使われない|variant_dict
+EG-024|値が使われない|variant_dict
+EG-025|仕様に反する|選択肢の組み合わせが重複
+EG-026|仕様に反する|選択肢の組み合わせが重複
+EG-027|仕様に反する|gtin
+EG-028|仕様に反する|star_rating とレビュー件数
+EG-029|仕様に反する|返品の期限
+EG-030|必須の欄が欠ける|seller_name
+EG-030|仕様に反する|mpn='n/a'
+集計: {'問題なし': 13, '行が外れる': 3, '必須の欄が欠ける': 2, '注意': 1, '値が使われない': 5, '価格の形が違う': 2, '仕様に反する': 6}
